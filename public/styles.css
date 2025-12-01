@@ -1,0 +1,14 @@
+.header {
+    background-color: red;
+    padding: 8px;
+}
+
+.main {
+    background-color: rgb(165, 111, 39);
+    padding: 16px 8px;
+}
+
+.footer {
+    background-color: blueviolet;
+    padding: 8px;
+}

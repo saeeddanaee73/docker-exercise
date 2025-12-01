@@ -1,4 +1,3 @@
-version: '3'
 services:
   web:
     build: .
@@ -6,4 +5,4 @@ services:
       - "8080:80"
     volumes:
       - ./public:/usr/share/nginx/html
-    container_name: docker-exercise
+    container_name: docker-exercise-new
